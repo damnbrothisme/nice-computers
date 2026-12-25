@@ -1,0 +1,15 @@
+{
+  "name": "NICE COMPUTERS",
+  "phone": "+917042464512",
+  "whatsapp": "+917042464512",
+  "email": "adhiraj0shah@gmail.com",
+  "address": "District Centre, Janakpuri, Delhi",
+  "hours": "",
+  "services": {
+    "PC Repair": "repairs",
+    "Custom PC Build": "custom",
+    "Second-hand Computer": "preowned",
+    "First-hand Computer": "new",
+    "General Enquiry": "contact"
+  }
+}
